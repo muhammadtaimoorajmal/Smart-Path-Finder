@@ -1,0 +1,40 @@
+{
+  "islamabad_rawalpindi": {
+    "universities": [
+      {"id": "riphah", "name": "Riphah International University", "coordinates": [33.6844, 73.0479], "type": "university"},
+      {"id": "nust", "name": "NUST University", "coordinates": [33.6424, 72.9927], "type": "university"},
+      {"id": "quaid", "name": "Quaid-e-Azam University", "coordinates": [33.7456, 73.1151], "type": "university"},
+      {"id": "air", "name": "Air University", "coordinates": [33.6667, 73.1667], "type": "university"}
+    ],
+    "landmarks": [
+      {"id": "faisal", "name": "Faisal Mosque", "coordinates": [33.7294, 73.0375], "type": "landmark"},
+      {"id": "centaurus", "name": "Centaurus Mall", "coordinates": [33.6934, 73.0652], "type": "landmark"},
+      {"id": "monument", "name": "Pakistan Monument", "coordinates": [33.6934, 73.0652], "type": "landmark"},
+      {"id": "airport", "name": "Islamabad Airport", "coordinates": [33.6167, 73.1000], "type": "transport"}
+    ],
+    "commercial": [
+      {"id": "saddar", "name": "Rawalpindi Saddar", "coordinates": [33.6007, 73.0679], "type": "commercial"},
+      {"id": "jinnah", "name": "Jinnah Super Market", "coordinates": [33.7167, 73.0833], "type": "commercial"},
+      {"id": "blue_area", "name": "Blue Area", "coordinates": [33.7167, 73.0667], "type": "commercial"}
+    ],
+    "residential": [
+      {"id": "dha2", "name": "DHA Phase 2", "coordinates": [33.6000, 73.0500], "type": "residential"},
+      {"id": "bahria", "name": "Bahria Town", "coordinates": [33.5500, 73.0333], "type": "residential"},
+      {"id": "e7", "name": "Sector E-7", "coordinates": [33.7000, 73.0833], "type": "residential"}
+    ]
+  },
+  "roads": [
+    {"from": "riphah", "to": "nust", "base_time": 25, "distance": 12.5, "road_type": "highway"},
+    {"from": "riphah", "to": "faisal", "base_time": 15, "distance": 8.2, "road_type": "highway"},
+    {"from": "riphah", "to": "centaurus", "base_time": 12, "distance": 6.5, "road_type": "main_road"},
+    {"from": "riphah", "to": "monument", "base_time": 6, "distance": 3.1, "road_type": "city_road"},
+    {"from": "nust", "to": "airport", "base_time": 20, "distance": 12.1, "road_type": "highway"},
+    {"from": "nust", "to": "centaurus", "base_time": 18, "distance": 9.3, "road_type": "main_road"},
+    {"from": "faisal", "to": "centaurus", "base_time": 8, "distance": 4.3, "road_type": "main_road"},
+    {"from": "centaurus", "to": "bahria", "base_time": 25, "distance": 15.7, "road_type": "highway"},
+    {"from": "saddar", "to": "dha2", "base_time": 10, "distance": 5.2, "road_type": "city_road"},
+    {"from": "air", "to": "quaid", "base_time": 18, "distance": 9.8, "road_type": "main_road"},
+    {"from": "centaurus", "to": "blue_area", "base_time": 5, "distance": 2.1, "road_type": "city_road"},
+    {"from": "faisal", "to": "quaid", "base_time": 5, "distance": 2.5, "road_type": "city_road"}
+  ]
+}
